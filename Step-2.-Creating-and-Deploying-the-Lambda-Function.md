@@ -19,12 +19,16 @@ We'll come back for that soma.zip later.
 1. Log in to the [AWS Management Console](https://console.aws.amazon.com/console/home?region=us-east-1)
 2. Make sure you're in US-East by checking the top right corner as Alexa skills need to be in this region.
     - If you're not select it from the drop down in the upper right corner
+    ![us-east](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-us-east.jpg)
 3. Select IAM from the services list or drop down.
+    ![iam](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-iam.jpg)
 4. Select Roles from the left sidebar
+    ![us-east](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-roles.jpg)
 5. Click Create New Role
     - Name: alexa-soma-fm
     - Click Next Step
     - In AWS Service Roles Select AWS Lambda
+    ![us-east](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-role-type.jpg)
     - In Attach Policy Select the following
         - AmazonDynamoDBFullAccess
         - CloudWatchLogsFullAccess
