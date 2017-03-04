@@ -15,6 +15,22 @@ Assuming your local machine is set up for [Node](https://nodejs.org/en/) and [NP
 
 We'll come back for that soma.zip later.
 
+## Create an AWS Role for access to Lambda, CloudWatch Logs and DynamoDB.
+1. Log in to the [AWS Management Console](https://console.aws.amazon.com/console/home?region=us-east-1)
+2. Make sure you're in US-East by checking the top right corner as Alexa skills need to be in this region.
+    - If you're not select it from the drop down in the upper right corner
+3. Select IAM from the services list or drop down.
+4. Select Roles from the left sidebar
+5. Click Create New Role
+    - Name: alexa-soma-fm
+    - Click Next Step
+    - In AWS Service Roles Select AWS Lambda
+    - In Attach Policy Select the following
+        - AmazonDynamoDBFullAccess
+        - CloudWatchLogsFullAccess
+    - Click Next Step
+    - Click Create Role
+
 ## Create the Lambda Function
 1. Log in to the [AWS Management Console](https://console.aws.amazon.com/console/home?region=us-east-1)
 2. Make sure you're in US-East by checking the top right corner as Alexa skills need to be in this region.
