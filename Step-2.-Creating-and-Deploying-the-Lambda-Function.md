@@ -54,4 +54,10 @@ We'll come back for that soma.zip later.
     - Existing Role: alexa-soma-fm
     - Leave everything else at defaults
     - Click Next
-7. 
+7. Review Page
+    - Click Create Function
+8. Lambda Page
+    - Copy the AWS resource id and save it for use in the skill
+    - The AWS resource id is at the top right of this page
+
+We can now finalize the skill in the developer portal. Proceed to Step 3.
