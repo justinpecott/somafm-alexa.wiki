@@ -17,6 +17,9 @@ Go to [Amazon Developer Portal](https://developer.amazon.com) and create an acco
         - Enter Type: SOMA_FM_CHANNELS
         - Enter Values: Paste the contents from SOMA_FM_CHANNELS
         - Click Save
-    - Sample Utterances: Paste the contents from Utterances.txt and Click Save
-    - Click Next
-4. 
+    - Sample Utterances: Paste the contents from Utterances.txt
+    - Click Save
+4. Copy the skill id and save it for use in the code.
+    - The skill id is at the top of the page 
+
+We need to move on to deploying the skill in Lambda before we can complete the rest of the skill setup.
