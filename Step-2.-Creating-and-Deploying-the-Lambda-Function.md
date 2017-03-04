@@ -14,3 +14,28 @@ Assuming your local machine is set up for [Node](https://nodejs.org/en/) and [NP
     zip -r ../soma.zip .
 
 We'll come back for that soma.zip later.
+
+## Create the Lambda Function
+1. Log in to the [AWS Management Console](https://console.aws.amazon.com/console/home?region=us-east-1)
+2. Make sure you're in US-East by checking the top right corner as Alexa skills need to be in this region.
+    - If you're not select it from the drop down in the upper right corner
+2. Select Lambda from the list of selections
+3. Click Create Lambda Function
+4. Select Blueprint Page
+    - Select Blank Function
+5. Configure Triggers Page
+    - Click in the box with the dotted line and select Alexa Skills Kit
+    - Click Next
+6. Configure Function Page
+    - Name: SomaFM
+    - Description: Anything works
+    - Runtime: Node.js 4.3
+    - Code Entry Type: Upload a Zip
+    - Function Package: Select the _soma.zip_ from your machine
+    - Encryption Handlers: Skip this section
+    - Handler: index.handler
+    - Role: Choose an existing role
+    - Existing Role: alexa-soma-fm
+    - Leave everything else at defaults
+    - Click Next
+7. 
