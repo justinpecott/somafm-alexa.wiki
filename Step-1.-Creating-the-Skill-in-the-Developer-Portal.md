@@ -18,7 +18,7 @@ Go to [Amazon Developer Portal](https://developer.amazon.com) and create an acco
     - Custom Slot Types:
         - Click Add
         - Enter Type: SOMA_FM_CHANNELS
-        - Enter Values: Paste the contents from [SOMA_FM_CHANNELS](https://raw.githubusercontent.com/justinpecott/somafm-alexa/blob/master/speechAssets/SOMA_FM_CHANNELS)
+        - Enter Values: Paste the contents from [SOMA_FM_CHANNELS](https://raw.githubusercontent.com/justinpecott/somafm-alexa/master/speechAssets/SOMA_FM_CHANNELS)
         - Click Save
     - Sample Utterances: Paste the contents from [Utterances.txt](https://raw.githubusercontent.com/justinpecott/somafm-alexa/master/speechAssets/Utterances.txt)
     - Click Save
