@@ -30,4 +30,4 @@ Go to [Amazon Developer Portal](https://developer.amazon.com) and create an acco
     
     ![skill-id](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-skill-id.jpg)
 
-We need to move on to deploying the skill in Lambda before we can complete the rest of the skill setup.
+We need to move on to deploying the skill in Lambda before we can complete the rest of the skill setup. [Proceed to Step 2](https://github.com/justinpecott/somafm-alexa/wiki/Step-2.-Creating-and-Deploying-the-Lambda-Function)
