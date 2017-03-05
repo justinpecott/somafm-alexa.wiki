@@ -1,7 +1,7 @@
 ## Amazon Developer Account
 Go to [Amazon Developer Portal](https://developer.amazon.com) and create an account if you haven't already.
 
-## Steps to Create the App
+## Steps to Create the Skill
 1. Navigate to the Alexa tab and then click on _Get Started >_ in the Alexa Skills Kit section.
 2. Enter the following values on the Skill Information page
     - Skill Type: Custom Interaction Model
