@@ -30,4 +30,5 @@ These are most up to you. Here are the values that popped into my head.
     - Large Image: ![soma-512x512.jpg](https://github.com/justinpecott/somafm-alexa/blob/master/img/soma-512x512.jpg)
     - Click Next
 8. Enter the following values on the Privacy and Compliance Page
+
 No for all the yes/no questions and then your judgement on the rest.
