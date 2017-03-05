@@ -50,13 +50,25 @@ We'll come back for that soma.zip later.
 1. Log in to the [AWS Management Console](https://console.aws.amazon.com/console/home?region=us-east-1)
 2. Make sure you're in US-East by checking the top right corner as Alexa skills need to be in this region.
     - If you're not select it from the drop down in the upper right corner
+
+    ![us-east](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-us-east.jpg)
+
 2. Select Lambda from the list of selections
 3. Click Create Lambda Function
+
+    ![create-lambda](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-create-function.jpg)
+
 4. Select Blueprint Page
     - Select Blank Function
+
+    ![blueprint](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-blueprint.jpg)
+
 5. Configure Triggers Page
     - Click in the box with the dotted line and select Alexa Skills Kit
     - Click Next
+
+    ![configure-triggers](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-configure-triggers.jpg)
+
 6. Configure Function Page
     - Name: SomaFM
     - Description: Anything works
@@ -69,10 +81,15 @@ We'll come back for that soma.zip later.
     - Existing Role: alexa-soma-fm
     - Leave everything else at defaults
     - Click Next
+
+    ![configure-function](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-configure-function.jpg)
+
 7. Review Page
     - Click Create Function
 8. Lambda Page
     - Copy the AWS resource id and save it for use in the skill
     - The AWS resource id is at the top right of this page
+
+    ![arn](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-arn.jpg)
 
 We can now finalize the skill in the developer portal. Proceed to Step 3.
