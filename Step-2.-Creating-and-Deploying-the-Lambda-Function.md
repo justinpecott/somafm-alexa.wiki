@@ -90,8 +90,8 @@ We'll come back for that soma.zip later.
 7. Review Page
     - Click Create Function
 8. Lambda Page
-    - Copy the AWS resource id and save it for use in the skill
-    - The AWS resource id is at the top right of this page
+    - Copy the Amazon resource name and save it for use in the skill
+    - The Amazon resource name is at the top right of this page and starts with 'arn'
 
     ![arn](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-arn.jpg)
 
