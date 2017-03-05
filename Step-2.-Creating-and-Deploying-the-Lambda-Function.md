@@ -95,4 +95,4 @@ We'll come back for that soma.zip later.
 
     ![arn](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-arn.jpg)
 
-We can now finalize the skill in the developer portal. Proceed to Step 3.
+We can now finalize the skill in the developer portal. Proceed to [Step 3](https://github.com/justinpecott/somafm-alexa/wiki/Step-3.-Finish-the-Skill-in-the-Developer-Portal).
