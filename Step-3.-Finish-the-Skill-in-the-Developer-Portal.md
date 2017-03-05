@@ -31,3 +31,6 @@ Most of these are up to you. Here are the values that popped into my head.
     - Click Next
 8. Enter the following values on the Privacy and Compliance Page
     - No for all the yes/no questions and then your judgement on the rest.
+
+## Certification
+Note that _only_ Soma FM can certify with the 'soma fm' utterance. 
