@@ -54,6 +54,9 @@ We'll come back for that soma.zip later.
     ![us-east](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-us-east.jpg)
 
 2. Select Lambda from the list of selections
+
+    ![lambda](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-lambda.jpg)
+
 3. Click Create Lambda Function
 
     ![create-lambda](https://github.com/justinpecott/somafm-alexa/blob/master/img/wiki-create-function.jpg)
