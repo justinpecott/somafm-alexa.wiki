@@ -10,7 +10,7 @@ Go to [AWS Management Console](https://aws.amazon.com) and create an account.
 Assuming your local machine is set up for [Node](https://nodejs.org/en/) and [NPM](https://www.npmjs.com); here are the steps.
 
     cd js
-    npm build
+    npm install
     zip -r ../soma.zip .
 
 We'll come back for that soma.zip later.
